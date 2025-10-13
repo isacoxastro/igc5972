@@ -94,7 +94,9 @@ html {
 }
 
 body {
-	background: #143147;
+	background: #4B7389;
+	/* old color:  #143147 */
+
 }
 
 	body.is-preload *, body.is-preload *:before, body.is-preload *:after {
